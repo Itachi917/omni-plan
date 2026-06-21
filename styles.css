@@ -2544,6 +2544,8 @@ section {
 .book-cover-3 { background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%); }
 .book-cover-4 { background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%); }
 .book-cover-5 { background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%); }
+.book-cover-6 { background: linear-gradient(135deg, #f43f5e 0%, #fda4af 100%); }
+.book-cover-7 { background: linear-gradient(135deg, #0ea5e9 0%, #7dd3fc 100%); }
 
 .book-card-item h5 {
     font-size: 0.75rem;

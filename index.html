@@ -16,7 +16,7 @@
     <header class="main-header">
         <div class="header-container">
             <div class="logo-area">
-                <img src="logo.jpeg" alt="شعار مستلزمات الحياة المنظمة الذكية" class="logo-img">
+                <img src="new logo.jpeg" alt="شعار مستلزمات الحياة المنظمة الذكية" class="logo-img">
                 <div class="brand-text">
                     <h1>مستلزمات الحياة المنظمة الذكية</h1>
                     <p>دمج المنتجات الصديقة للبيئة بالبنية الرقمية التفاعلية</p>
@@ -108,7 +108,7 @@
                         <p>منظمات مكتبية خشبية أنيقة وحوامل تفاعلية وجدول مهام يومية محفز للأطفال.</p>
                         <ul class="product-features">
                             <li>🎯 3 ألعاب تعليمية تفاعلية</li>
-                            <li>📖 3 قصص فهم مقروء مع اختبارات</li>
+                            <li>📖 5 قصص فهم مقروء مع اختبارات</li>
                             <li>🕌 تعليم الصلاة وتتبع العادات</li>
                             <li>🔊 أدعية يومية مسموعة ومقروءة</li>
                         </ul>
@@ -156,7 +156,7 @@
                             <li>📅 منظم مهام وكتاب وصفات عائلي</li>
                             <li>🇴🇲 دليل عطلة نهاية الأسبوع في محافظات عمان</li>
                             <li>🛒 حاسبة الميزانية الذكية التفاعلية للتسوق</li>
-                            <li>📚 5 كتب تنمية رقمية، ومصحف تفاعلي وأذكار</li>
+                            <li>📚 7 كتب تنمية رقمية، ومصحف تفاعلي وأذكار</li>
                         </ul>
                         <button class="btn-card">افتح لوحة البالغين الرقمية 👈</button>
                     </div>
@@ -518,6 +518,8 @@
                                             <button class="story-btn active" id="btn-story-1" onclick="loadStory(1)">أحمد والشتلة</button>
                                             <button class="story-btn" id="btn-story-2" onclick="loadStory(2)">السر الخشبي</button>
                                             <button class="story-btn" id="btn-story-3" onclick="loadStory(3)">قطرة الماء</button>
+                                            <button class="story-btn" id="btn-story-4" onclick="loadStory(4)">شجرة اللبان</button>
+                                            <button class="story-btn" id="btn-story-5" onclick="loadStory(5)">المبتكر الصغير</button>
                                         </div>
                                         <div class="story-panel">
                                             <h4 id="story-title">أحمد والشتلة الصغيرة</h4>
@@ -612,6 +614,14 @@
                                             <div class="supp-list-item" onclick="selectSupp(2)">
                                                 <h5>دعاء النوم والاستيقاظ 🌙</h5>
                                                 <p>باسمك اللهم أموت وأحيا...</p>
+                                            </div>
+                                            <div class="supp-list-item" onclick="selectSupp(3)">
+                                                <h5>دعاء الخروج من المنزل 🚶</h5>
+                                                <p>بسم الله، توكلت على الله...</p>
+                                            </div>
+                                            <div class="supp-list-item" onclick="selectSupp(4)">
+                                                <h5>دعاء ركوب السيارة 🚗</h5>
+                                                <p>بسم الله والحمد لله، سبحان الذي...</p>
                                             </div>
                                         </div>
                                     </div>
@@ -778,6 +788,7 @@
                                             <div class="article-selector">
                                                 <button class="art-btn active" id="btn-art-1" onclick="loadArticle(1)">قوة الانضباط</button>
                                                 <button class="art-btn" id="btn-art-2" onclick="loadArticle(2)">تقنية الطماطم</button>
+                                                <button class="art-btn" id="btn-art-3" onclick="loadArticle(3)">تغلب على القلق</button>
                                             </div>
                                             <div class="article-body-panel" id="article-body-text">
                                                 <!-- loaded dynamic article -->
@@ -830,6 +841,8 @@
                                             <button class="recipe-btn active" id="btn-rec-1" onclick="loadRecipe(1)">مكبوس دجاج صحي</button>
                                             <button class="recipe-btn" id="btn-rec-2" onclick="loadRecipe(2)">سلطة تمر وجوز</button>
                                             <button class="recipe-btn" id="btn-rec-3" onclick="loadRecipe(3)">شوربة الشوفان</button>
+                                            <button class="recipe-btn" id="btn-rec-4" onclick="loadRecipe(4)">صالونة خضار</button>
+                                            <button class="recipe-btn" id="btn-rec-5" onclick="loadRecipe(5)">ليمون ونعناع</button>
                                         </div>
                                         
                                         <div class="recipe-panel">
@@ -909,6 +922,7 @@
                                             <option value="dhofar">محافظة ظفار</option>
                                             <option value="dakhiliyah">محافظة الداخلية</option>
                                             <option value="sharqiyah">محافظة جنوب الشرقية</option>
+                                            <option value="batinah">محافظة جنوب الباطنة</option>
                                         </select>
 
                                         <div class="weekend-places-list" id="weekend-places-container">
@@ -988,6 +1002,8 @@
                                                 <option value="fatihah">1. سورة الفاتحة</option>
                                                 <option value="mulk">67. سورة الملك</option>
                                                 <option value="yaseen">36. سورة يس</option>
+                                                <option value="kahf">18. سورة الكهف (أوائلها)</option>
+                                                <option value="rahman">55. سورة الرحمن (أوائلها)</option>
                                             </select>
                                             <div class="quran-display-settings">
                                                 <button class="q-setting-btn" onclick="adjustQuranFont(2)">A+</button>
